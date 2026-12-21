@@ -1,0 +1,54 @@
+---
+import ProjectLayout from "../layouts/ProjectLayout.astro"
+import Citation from "../components/Citation.astro";
+const authors = [
+  {
+    name: "Gilles Eerlings",
+    self: true,
+    image: "/images/gilles.jpg"
+  },
+  {
+    name: "Seppe Vandenberk",
+    url: "https://seppe-vandenberk.github.io/",
+    image: "/images/authors/seppe.jpg"
+  },
+  {
+    name: "Sebe Vanbrabant",
+    url: "https://sebev.github.io/",
+    image: "/images/authors/sebe.jpeg"
+  },
+  {
+    name: "Gustavo Rovelo Ruiz",
+    url: "https://gustavorovelo.net/",
+    image: "/images/authors/gustavo.jpg"
+  },
+  {
+    name: "Kris Luyten",
+    url: "https://www.krisluyten.net/",
+    image: "/images/authors/kris.png"
+  },
+];
+
+
+const decisionStabilityBibtex = `Waiting for the proceedings for the complete bibtex entry.`;
+---
+
+<ProjectLayout
+  title="This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making"
+  venue="The ACM CHI Conference on Human Factors in Computing Systems (CHI) 2027"
+  authors={authors}
+  abstract="Model multiplicity states that predictive models with similar performance can disagree on individual cases, meaning predictions depend on the selected model. To address this in AI-assisted decision-making, we evaluated three decision-support interfaces in a between-subjects study with 53 participants completing 16 simulated credit-risk assessments: a single-model baseline, an interface that adds decision stability, and one that additionally adds decision-path-stability. Decision stability summarizes agreement between a deployed model and similarly performing alternatives, while decision-path-stability captures variation in the case-specific decision processes behind their predictions. We found no clear evidence that stability information changed decision accuracy, but it increased resistance to the single model and made switching more responsive to agreement across similar models. This information increased perceived workload, although usability did not differ significantly. We argue that communicating decision stability is important for distinguishing robust decisions across similar alternative models from decisions that remain uncertain due to model selection."
+  heroImage="/images/decision-stability.png"
+  heroImageAlt="Three-panel comic: a single AI model looks authoritative; people resist it more when they see multiple plausible alternatives; but when the models agree, people are more willing to follow."
+  links={[
+    {
+      label: "Cite",
+      url: "#citation",
+    },
+  ]}
+>
+<Citation bibtex={decisionStabilityBibtex} />
+
+
+
+</ProjectLayout>
