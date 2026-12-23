@@ -15,6 +15,7 @@ interface Props {
   imageAlt: string;
   projectUrl: string;
   paperUrl?: string;
+  preprintUrl?: string;
   codeUrl?: string;
 }
 
@@ -28,6 +29,7 @@ const {
   imageAlt,
   projectUrl,
   paperUrl,
+  preprintUrl,
   codeUrl,
 } = Astro.props;
 ---
@@ -138,6 +140,20 @@ const {
 					text-neutral-600 transition-colors hover:text-accent"
           >
             Paper ↗
+          </a>
+        )
+      }
+
+      {
+        preprintUrl && (
+          <a
+            href={preprintUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-mono text-xs uppercase tracking-[0.08em]
+					text-neutral-600 transition-colors hover:text-accent"
+          >
+            Preprint ↗
           </a>
         )
       }
